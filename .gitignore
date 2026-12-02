@@ -1,0 +1,17 @@
+# Secrets — never commit
+secrets/
+*.env
+*.local.js
+
+# Local live-run artifacts
+live-run-*.log
+live-run-console.log
+run-live.sh
+
+# Foundry build artifacts
+cache/
+out/
+broadcast/
+
+# Node
+node_modules/
