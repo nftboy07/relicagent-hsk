@@ -129,7 +129,7 @@ Chain testnet — chain ID 133, RPC https://testnet.hsk.xyz**. Payer agent:
 - **HSP QA payment:** the toolkit is live-wired to the deployed contracts (chain 133) with all 67 tests green, and HSP's testnet USDC is pinned and verified on-chain (0x8FE3cB719Ee4410E236Cd6b72ab1fCDC06eF53c6, 6 decimals). The live QA payment call itself is not yet executed: the QA MCP endpoint currently refuses connections from our network exit (Cloudflare 403), and the payer wallet holds no testnet USDC (no public claim route exists for the chain-133 token). The HSP client, guardrails and mandate flow are complete and covered by the offline suite (23/23 HSP tests); the live call runs as soon as an unblocked route to the QA endpoint is available.
 - **Mainnet deployment:** pending the organizer-facing decision. The hackathon rules require a mainnet (chain 177) deployment for demo selection and prize claim; this submission does **not** promise one.
 - **GitHub repository:** https://github.com/nftboy07/relicagent-hsk
-- **Demo video:** TO BE FILLED
+- **Demo video:** https://www.youtube.com/watch?v=RqOhDv3sRnQ
 
 ## Builder
 
