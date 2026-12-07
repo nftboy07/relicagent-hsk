@@ -1,1 +1,32 @@
-{"author":"Crypto Relic","description":"RelicAgent — a guardrailed AI-agent payments & settlement toolkit for HashKey Chain (HSK Chain Horizon Hackathon, track: Agent Payments & A2A Settlement). A dependency-free Solidity settlement escrow (RelicSettle) plus a zero-dependency Node planner/guardrail/executor toolkit. Offline build: simulated execution on sample data; HashKey Chain live parameters are TODO(live).","engines":{"node":">=18"},"license":"MIT","name":"relicagent-hsk-chain","private":true,"scripts":{"test":"node toolkit/test/run-tests.js && node toolkit/test/hsp-tests.js && forge test --offline"},"type":"commonjs","version":"0.1.0"}
+{
+  "name": "relicagent-hsk-chain",
+  "version": "0.1.0",
+  "description": "RelicAgent — guardrailed AI-agent payments and settlement for HashKey Chain. A dependency-free Solidity escrow (RelicSettle) plus a zero-dependency Node toolkit that turns payment intents into guardrail-checked, human-approved settlement plans over escrow and HSP Payment Mandate rails.",
+  "author": "Crypto Relic",
+  "license": "MIT",
+  "homepage": "https://github.com/nftboy07/relicagent-hsk#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nftboy07/relicagent-hsk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nftboy07/relicagent-hsk/issues"
+  },
+  "keywords": [
+    "hashkey-chain",
+    "ai-agents",
+    "agent-payments",
+    "settlement",
+    "escrow",
+    "eip-3009",
+    "solidity",
+    "foundry"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "test": "node toolkit/test/run-tests.js && node toolkit/test/hsp-tests.js && forge test --offline"
+  }
+}
